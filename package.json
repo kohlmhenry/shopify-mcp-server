@@ -1,0 +1,18 @@
+{
+  "name": "shopify-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Shopify Admin API - connects your Shopify store to MCP-compatible clients like Solace",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
